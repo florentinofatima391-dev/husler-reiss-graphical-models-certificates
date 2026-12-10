@@ -1,0 +1,80 @@
+{
+  "upstream": {
+    "ewine_room0.csv": {
+      "url": "https://raw.githubusercontent.com/ewine-project/UWB-localization/836e81af518c9b779f220becbb59fb2f5fa8069f/data/localization/dataset1/tag_room0.csv",
+      "sha256": "d2612b91494d00fba32e6cbd381c433ae3f47066ccacfdd9b8cf46e25b493831"
+    },
+    "ewine_room1.csv": {
+      "url": "https://raw.githubusercontent.com/ewine-project/UWB-localization/836e81af518c9b779f220becbb59fb2f5fa8069f/data/localization/dataset1/tag_room1.csv",
+      "sha256": "f6b7a276f6336fc7f2bbb05368fdb61c36a3742ec1adc4961ddbe1e6cb5a0c47"
+    },
+    "pyramic_pyramic_tdoa.json": {
+      "url": "https://raw.githubusercontent.com/fakufaku/pyramic-dataset/cb92c2816188fa956cb296f9064f88c22f6fc53f/calibration/pyramic_tdoa.json",
+      "sha256": "32361c3beee50748317a11e6ee05abd225d39804229614e3b02e314bbfe201b3"
+    },
+    "pyramic_calibrated_locations.json": {
+      "url": "https://raw.githubusercontent.com/fakufaku/pyramic-dataset/cb92c2816188fa956cb296f9064f88c22f6fc53f/calibration/calibrated_locations.json",
+      "sha256": "d58176e2855c028e724028577b01d5f5abcdd9a87f35dc7aa9e27072ff7b44a9"
+    },
+    "meta_IIoT_19.csv": {
+      "url": "https://raw.githubusercontent.com/JaronFontaine/UWB-dataset-from-an-office-industrial-and-university-environment/f5b270d12d7129a95426e0f738b28449fa3cb6c1/meta_IIoT_19.csv",
+      "sha256": "0160bfeeb16cb2f372b7acd0ecede2a9242e2938ea69a3e36165ff0884374860"
+    }
+  },
+  "staged_classification": {
+    "sha256": "16ad94ca79b3f16e60f08e5e531a15577cbeaa24c5fca5a77c68d7137f49573f",
+    "rows": 6000,
+    "nlos": 2968,
+    "columns": 1031,
+    "reference_positions": false
+  },
+  "surveyed_localization": {
+    "rows": 9902,
+    "room_sizes": [
+      4802,
+      5100
+    ],
+    "positions": 100,
+    "record_overlap_with_staged": 0,
+    "error_definition": "reported range minus the Euclidean distance of supplied tag and anchor XY locations, metres",
+    "per_label": {
+      "0": {
+        "n": 3200,
+        "quantiles_10_50_90_m": [
+          0.11393202250021028,
+          0.20000000000000018,
+          0.31000000000000005
+        ]
+      },
+      "1": {
+        "n": 6702,
+        "quantiles_10_50_90_m": [
+          0.18904810515469883,
+          0.33999999999999986,
+          1.2754446796632406
+        ]
+      }
+    }
+  },
+  "pyramic": {
+    "delays": [
+      47,
+      180,
+      3
+    ],
+    "reference_mic": 0,
+    "sound_speed_m_s": 345.08736,
+    "manual_directions": [
+      3,
+      180,
+      3
+    ]
+  },
+  "idlab_iiot19": {
+    "packets": 17160,
+    "surveyed_anchors": 19,
+    "surveyed_tags": 14,
+    "observed_links": 248,
+    "nlos_packets": 12138
+  }
+}

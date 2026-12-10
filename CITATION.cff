@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+type: software
+message: "AI-assisted manuscript and exact rational/modular verification suite (Gemini 4 Carbon + GPT 6.2 Astra); cite using the metadata below."
+title: "Maximum Likelihood Degrees and Thresholds of Gaussian and Husler-Reiss Graphical Models (Certificates and Summary Archive)"
+authors:
+  - family-names: "123456"
+    alias: "123456"
+license: "CC-BY-4.0"
+keywords:
+  - "Husler-Reiss graphical models"
+  - "Huesler-Reiss distribution"
+  - "Gaussian graphical models"
+  - "extremal maximum likelihood degree"
+  - "extremal maximum likelihood threshold"
+  - "homaloidal spanning-tree polynomial"
+  - "one-edge chordal completion"
+  - "Euclidean distance matrix completion"
+  - "graph rigidity"
+  - "arXiv:2603.02191"

@@ -1,0 +1,11 @@
+Licensing Notice — Husler-Reiss Graphical Models Repository
+
+1. Original Manuscripts, Documentation, and Verification Scripts
+   - Original manuscript text, tables, and Markdown summaries created in this project (submitted under public handle `123456`, generated and cross-audited with Gemini 4 Carbon and GPT 6.2 Astra) are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/).
+   - Original Python and Singular verification scripts in `paper/hr-certificates.zip` are dual-licensed under the MIT License and CC BY 4.0 so researchers and automated tools may freely execute, inspect, and adapt them.
+
+2. Third-Party Redistributed File Inside `paper/hr-certificates.zip`
+   - `outputs/phase2_upgrade/contraction_connected8.g6` (also embedded inside `paper/Husler_Reiss_MLD_MLT_Conjectures_archival_embedded.pdf`) is an unmodified copy of Brendan D. McKay's `graph8c.g6` catalogue of 11,117 connected 8-vertex graphs (77,819 bytes, SHA-256 `0002354f1ab3344a2706626a037ad15367bf23a2163aa68f552c3a169ca9a036`), distributed by Brendan D. McKay (Australian National University, https://users.cecs.anu.edu.au/~bdm/data/) under CC BY 4.0.
+
+3. Upstream Applied-Pilot Datasets (Not Redistributed in Raw or Adapted Array Form)
+   - `applied_pilots/` distributes summary statistics and input SHA-256 audit metadata only. Upstream datasets retain their own terms as detailed in `AI_AND_DATA_PROVENANCE.md` (CRAN `graphicalExtremes` GPL-3 / Bavarian LfU CC BY 4.0 / OpenFlights ODbL-DbCL; eWINE localization CC BY-SA 4.0 and eWINE classification CC BY 4.0; Pyramic CC BY 4.0 data and MIT code; Flueratoru et al. CC BY 4.0; Fontaine et al. IDLab IIoT19 cited via upstream repository).

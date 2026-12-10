@@ -1,0 +1,26 @@
+{
+  "title": "Software & Exact Algebraic/Rigidity Certificates for Maximum Likelihood Degrees and Thresholds of Gaussian and H\u00fcsler\u2013Reiss Graphical Models",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "123456"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Husler-Reiss distribution",
+    "Huesler-Reiss graphical model",
+    "Gaussian graphical model",
+    "extremal maximum likelihood degree",
+    "extremal maximum likelihood threshold",
+    "homaloidal spanning-tree polynomial",
+    "Kirchhoff polynomial",
+    "one-edge chordal completion",
+    "Euclidean distance matrix completion",
+    "graph rigidity",
+    "arXiv:2603.02191",
+    "Gemini 4 Carbon",
+    "GPT 6.2 Astra"
+  ],
+  "description": "<p>Repository snapshot pairing the manuscript and standalone exact rational/modular/rigidity verification suite (<code>hr-certificates.zip</code>) resolving Conjectures 4.12 and 5.7 of Am\u00e9ndola, Coons, Alexandros Grosdos, and R\u00f6ttger (<code>arXiv:2603.02191</code>), the converse of Conjecture 2.17 of Shelby Cox, Pratik Misra, and Pardis Semnani (<code>arXiv:2402.06090v3</code>) on homaloidal spanning-tree polynomials, one-edge chordal completion and degree-two clique blow-up formulas extending Nidhi Metya (<code>arXiv:2610.19669</code>), exact degrees for all <code>K_{3,m}</code> correcting published Gaussian MLD entries for <code>K_{3,3}</code> and <code>K_{3,4}</code> (Uhler 2012) from 57 and 131 to 63 and 141, empirical variogram cell-rank formulas, the minimal <code>K_{5,5}</code> obstruction to converse generic-completion-rank elimination, and summary-only real-data pilot benchmarks.</p><p><strong>Human Role, AI Models &amp; Public Data Provenance:</strong> Human contributor <code>123456</code> selected the open problems, research directions, and evaluation branches; <strong>Gemini 4 Carbon</strong> and <strong>GPT 6.2 Astra</strong> (via Codex) derived the proofs, authored the deterministic verification scripts and manuscript, and audited public datasets (McKay <code>graph8c.g6</code> CC BY 4.0; summary-only pilots on CRAN <code>graphicalExtremes</code> 0.3.5 Danube/Texas panels, eWINE UWB, Pyramic 48-mic, IDLab IIoT19, and Flueratoru et al. UWB).</p>"
+}
