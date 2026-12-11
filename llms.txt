@@ -7,7 +7,7 @@
 ## Proved Theorems & Literature Corrections ([paper/Husler_Reiss_MLD_MLT_Conjectures.pdf](paper/Husler_Reiss_MLD_MLT_Conjectures.pdf))
 - [HR-T1 | Conjecture 4.12 of Amendola, Coons, Alexandros Grosdos, Rottger (arXiv:2603.02191) — PROVED]:
   For every connected simple graph G (n >= 2), eMLD(G) <= MLD(G). Cone equality G = G0 * {v} and chordal sufficiency were prior in arXiv:2603.02191; Atlas graph 198 (graph6 = Ep~o) is a non-cone, non-chordal, non-clique-separable equality witness with eMLD = MLD = 9.
-- [HR-T2 | Connected Induced-Minor Monotonicity & Homaloidal Spanning-Tree / Kirchhoff Polynomial (Shelby Cox, Pratik Misra, Pardis Semnani Conjecture 2.17, arXiv:2402.06090v3) — PROVED]:
+- [HR-T2 | Connected Induced-Minor Monotonicity & Homaloidal Spanning-Tree / Kirchhoff Polynomial (Shelby Cox, Pratik Misra, Pardis Semnani Conjecture 2.17, arXiv:2402.06090 / arXiv:2402.06090v3) — PROVED]:
   Contracting a simple edge cannot increase eMLD or MLD (eMLD(G/e) <= eMLD(G), MLD(G/e) <= MLD(G)), subdividing an edge cannot decrease either, and both are monotone under connected induced subgraphs (Gaussian induced-subgraph monotonicity was prior, arXiv:2410.07007; general edge deletion is NOT monotone).
   Corollary: For connected G, eMLD(G) = 1 iff G is chordal, proving the converse of Cox-Misra-Semnani Conjecture 2.17 (the spanning-tree / Kirchhoff polynomial is homaloidal iff G is chordal). Verified across all 11,117 connected 8-vertex graphs (160,220 contractions) using McKay's graph8c.g6 ([paper/hr-certificates.zip](paper/hr-certificates.zip)).
 - [HR-T3 | One-Edge Chordal Completion (One-Fill Graph) & Degree-Two Clique Blow-Up — PROVED]:

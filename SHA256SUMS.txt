@@ -1,13 +1,13 @@
-5ce954e6a24f340d2584262617b348ca1a8ff50ae235364cd88539d4dc9189b1        2266  .zenodo.json
+afa93572e0d38f60c86c0abe84a41c7f541bb4a6363cff5f35e292ce230e58c0        2560  .zenodo.json
 85f0e029a9b5df0ff9c65ce8bbd6ea4f4db11103d01a246870951c8b2826cab6        7185  AI_AND_DATA_PROVENANCE.md
 af1eb73830a7c5ab4b02b8c5f0f4ebc341345b279570576fefe4404155216359        3950  applied_pilots/APPLIED_PILOTS_SUMMARY.md
 4ef0012407cd1b4874403f32dc6fa86cbd747119c4f5341aff274f668581a6f8      141189  applied_pilots/comparison_summary.json
 baaadfd6cbb4d33ccd6fa72843ca4b9af19f50397ccf9206ffa69fa55469be20        2727  applied_pilots/public_input_audit.json
-8a39734c17673f19a97362910d8b5240093e3eff10acca98f910e00c32ac4ae3         748  CITATION.cff
+8f3248cb2a94344f70fa476195aa15e500eb12ed68444ee2e2072ac562932705        1246  CITATION.cff
 f29cbd363e788ca783e24e435c448727639a170b264df96aa682607e699a2dc1        1750  LICENSE
-17e035af014cb1742724ee5bc035e9cb87db73d788cb8b1a69718545991b1989        7956  llms.txt
+a6f11651bd9124e8e3b4b558bd3967eb96d934fbbb57e56cf80a2bd36efccf41        7975  llms.txt
 57c20a8f85a7c69adea5d060161a09d8302dba5a29970a40bcd2d15bde8edbc3     7750904  paper/hr-certificates.zip
 cca22290f2acf43cbf8d6b4a9c0d126522bd87bcc4b372983e98edbd2432109c     1078978  paper/Husler_Reiss_MLD_MLT_Conjectures.pdf
 d8a1217206fd1881a0cf4f0718f18e623f8ba1dc2d7a3afa8ef1bc815ed42841     8803058  paper/Husler_Reiss_MLD_MLT_Conjectures_archival_embedded.pdf
 4992c299a6ae4f8d274168c559d2fa329b7b2c05cd2e07d504fc0f0d22b323ba      233737  paper/main.tex
-03f2b0d7cbf49381c0098c6b8171ee8c7d4b57de221f50ad1272cc57120a4bd7       15529  README.md
+d766f9ed1cb9595361f8eb0d35a354d534302f8ed7dc79c9a497c0c9c8bc32df       15586  README.md
